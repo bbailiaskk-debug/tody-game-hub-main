@@ -21,6 +21,7 @@ const PROTECTED_PATHS = new Set([
   "/tictactoe",
   "/tutorial",
   "/wordle",
+  "/youtube",
 ]);
 
 export function requiresAuthentication(pathname: string) {

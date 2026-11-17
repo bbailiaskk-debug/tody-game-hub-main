@@ -20,6 +20,7 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "test:watch": "vitest",
+    "auto:push": "node scripts/auto-sync.mjs",
     "desktop": "electron desktop/main.cjs",
     "desktop:dev": "cross-env TODY_APP_ORIGIN=http://localhost:8080 electron desktop/main.cjs",
     "dist": "npm run build && node scripts/build-desktop.mjs",

@@ -27,7 +27,15 @@ describe("section authentication", () => {
   });
 
   it("requires authentication for other sections", () => {
-    for (const path of ["/ai", "/games", "/calendar", "/music", "/messages", "/tutorial"]) {
+    for (const path of [
+      "/ai",
+      "/games",
+      "/calendar",
+      "/music",
+      "/youtube",
+      "/messages",
+      "/tutorial",
+    ]) {
       expect(requiresAuthentication(path)).toBe(true);
     }
   });
@@ -36,6 +44,8 @@ describe("section authentication", () => {
     const storage = createStorage();
     expect(savePostLoginRedirect(storage, "/calendar")).toBe(true);
     expect(consumePostLoginRedirect(storage)).toBe("/calendar");
+    expect(savePostLoginRedirect(storage, "/youtube?video=latest")).toBe(true);
+    expect(consumePostLoginRedirect(storage)).toBe("/youtube?video=latest");
     expect(savePostLoginRedirect(storage, "/info")).toBe(false);
     expect(savePostLoginRedirect(storage, "//example.com")).toBe(false);
   });

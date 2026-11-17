@@ -347,19 +347,8 @@ function Index() {
         </div>
 
         <div className="relative aspect-square w-full max-w-md lg:justify-self-center">
-          {/*
-            The logo carries its own rounded frame, so nothing is put around it
-            here and nothing is cropped off it: `object-contain` in a square box
-            is an exact fit. The srcset is what stops the 720px file being sent
-            to a box that only needs 448 of it.
-          */}
-          <picture>
+          <picture className="absolute inset-0">
             <source type="image/webp" srcSet={LOGO_SRC_SET} sizes={LOGO_SIZES} />
-            {/*
-              No srcset here on purpose: the <source> above is what sizes the
-              file for a modern browser, and a webp srcset on the fallback would
-              send these very URLs to a browser that just failed to load them.
-            */}
             <img
               src="/tk-gamer-logo.png"
               alt="TK Gaming"
@@ -368,7 +357,7 @@ function Index() {
               loading="eager"
               fetchPriority="high"
               decoding="async"
-              className="absolute inset-0 size-full rounded-4xl object-contain"
+              className="size-full rounded-4xl object-contain opacity-100"
             />
           </picture>
         </div>

@@ -29,3 +29,13 @@ npm run dev
 runtime so chat and Durable Object endpoints are available. Use
 `npm run dev:vite` for Vite's hot-reloading UI development; that mode does not
 provide the chat Durable Object binding.
+
+### Автоматично commit и push
+
+Стартирайте `npm run auto:push`, за да следи файловете и след промяна да изпълнява
+`git add .`, `git commit -m "auto update"` и `git push`. Кратки поредици от промени
+се обединяват в един commit. Спрете наблюдението с `Ctrl+C`.
+
+За безопасност скриптът отказва да стартира, ако има незаписани промени или
+текущият branch няма upstream. Проверете `.gitignore` преди употреба, тъй като
+всички незабранени за Git промени могат да бъдат автоматично качени.

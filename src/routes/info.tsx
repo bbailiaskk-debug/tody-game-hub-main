@@ -235,10 +235,10 @@ function InfoPage() {
             <div className='flex flex-col rounded-2xl border border-border bg-card p-4 sm:p-5 ml-[3px] mt-[1px]'>
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-surface/70">
                 <img
-                  src="/images/profile-portrait.webp"
+                  src="/Screenshot_8.png"
                   alt={isBg ? "Профилна снимка" : "Profile photo"}
-                  width={857}
-                  height={1222}
+                  width={791}
+                  height={1265}
                   fetchPriority="high"
                   decoding="async"
                   className='absolute inset-0 h-full w-full rounded-xl object-cover object-center ml-[4px] mt-[6px]'

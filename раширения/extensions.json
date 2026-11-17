@@ -1,0 +1,418 @@
+[
+  {
+    "id": "TypeScriptTeam.jsts-chat-features",
+    "name": "JS/TS Chat Features",
+    "description": "Provides extensions to VS Family to improve the Copilot experience in JavaScript and TypeScript contexts",
+    "version": "0.0.6",
+    "publisher": "TypeScriptTeam",
+    "state": true
+  },
+  {
+    "id": "GitHub.copilot-chat",
+    "name": "GitHub Copilot",
+    "description": "AI chat features powered by Copilot",
+    "version": "0.73.0",
+    "publisher": "GitHub",
+    "state": true
+  },
+  {
+    "id": "aaravb.chrome-extension-developer-tools",
+    "name": "Chrome Extension Developer Tools",
+    "description": "VSCode support for Chrome extension development",
+    "version": "2.1.0",
+    "publisher": "aaravb",
+    "state": false
+  },
+  {
+    "id": "akamud.vscode-javascript-snippet-pack",
+    "name": "JavaScript Snippet Pack ",
+    "description": "A snippet pack to make you more productive working with JavaScript",
+    "version": "0.1.6",
+    "publisher": "akamud",
+    "state": false
+  },
+  {
+    "id": "AlessandroBenassi.cloudflare-devtools",
+    "name": "Cloudflare DevTools",
+    "description": "Manage Cloudflare's Development Mode and Cache from VS Code.",
+    "version": "1.1.2",
+    "publisher": "AlessandroBenassi",
+    "state": true
+  },
+  {
+    "id": "andremota.livewall",
+    "name": "LiveWall — Wallpapers & Backgrounds",
+    "description": "Animated video and GIF wallpapers behind your code — smooth, readable, and they pause themselves when you look away.",
+    "version": "1.2.2",
+    "publisher": "andremota",
+    "state": true
+  },
+  {
+    "id": "AnzaCloud.flare-cloudflare-pages",
+    "name": "Flare - Cloudflare Pages Deploy",
+    "description": "Deploy to Cloudflare Pages directly from VS Code. Build and ship your sites without leaving your editor.",
+    "version": "0.1.1",
+    "publisher": "AnzaCloud",
+    "state": false
+  },
+  {
+    "id": "aryanpandey.lablock",
+    "name": "LabLock",
+    "description": "LabLock is a VS Code extension designed for controlled programming labs and coding assessments. It provides a secure lab mode with password-protected access, built-in calculator and notepad, paste control, protected session exit, and teacher-controlled password management. It is designed to keep students inside a focused coding environment while providing the basic tools they may need during a lab session.",
+    "version": "0.0.1",
+    "publisher": "aryanpandey",
+    "state": true
+  },
+  {
+    "id": "AufaLau.memcached-viewer",
+    "name": "Memcached Editor",
+    "description": "",
+    "version": "0.1.7",
+    "publisher": "AufaLau",
+    "state": false
+  },
+  {
+    "id": "axetroy.vscode-http-proxy",
+    "name": "Http Proxy",
+    "description": "Start HTTP proxy server",
+    "version": "0.1.3",
+    "publisher": "axetroy",
+    "state": false
+  },
+  {
+    "id": "be5invis.vscode-icontheme-nomo-dark",
+    "name": "Nomo Dark Icon Theme",
+    "description": "Nomo Dark Icon Theme",
+    "version": "1.3.9",
+    "publisher": "be5invis",
+    "state": false
+  },
+  {
+    "id": "BhargavDetroja.export-your-extensions",
+    "name": "Export Your Extensions",
+    "description": "Selectively export and import VS Code extensions with an intuitive interface. Choose exactly which extensions to backup or restore using interactive webviews.",
+    "version": "2.0.0",
+    "publisher": "BhargavDetroja",
+    "state": true
+  },
+  {
+    "id": "chr33s.modelflare",
+    "name": "Cloudflare Models for Copilot",
+    "description": "Automatically surfaces all Cloudflare Workers AI models in VS Code Copilot Chat",
+    "version": "0.1.3",
+    "publisher": "chr33s",
+    "state": true
+  },
+  {
+    "id": "chrony.efpss",
+    "name": "Easy FPS Editor Script Language Support",
+    "description": "Supoorting the scripting language of Easy FPS eaditor",
+    "version": "0.0.1",
+    "publisher": "chrony",
+    "state": false
+  },
+  {
+    "id": "cloudflare.cloudflare-workers-bindings-extension",
+    "name": "Cloudflare Workers",
+    "description": "Manage your Cloudflare Worker's bindings",
+    "version": "0.0.10",
+    "publisher": "cloudflare",
+    "state": true
+  },
+  {
+    "id": "clydedsouza.google-analytics-snippets-vscode",
+    "name": "Google Analytics Snippets for VS Code",
+    "description": "Google Analytics Snippets for VS Code helps you write global site tag (gtag.js) code with ease.",
+    "version": "1.0.0",
+    "publisher": "clydedsouza",
+    "state": false
+  },
+  {
+    "id": "Codebuddy.ai-codebuddy",
+    "name": "ai-codebuddy",
+    "description": "An Ai coding companion",
+    "version": "0.0.2",
+    "publisher": "Codebuddy",
+    "state": false
+  },
+  {
+    "id": "codelock.codelock",
+    "name": "CodeLock — Protect Files from AI Edits",
+    "description": "Password-protect files and folders from accidental or AI-driven changes. Offline, local, no cloud.",
+    "version": "0.7.4",
+    "publisher": "codelock",
+    "state": true
+  },
+  {
+    "id": "Continue.continue",
+    "name": "Continue - open-source AI code agent",
+    "description": "The leading open-source AI code agent",
+    "version": "2.0.0",
+    "publisher": "Continue",
+    "state": true
+  },
+  {
+    "id": "DanielSanMedium.dscodegpt",
+    "name": "CodeGPT: AI Coding Agents & Chat",
+    "description": "Free AI coding every day — chat & AI agents with Claude, GPT, Gemini, DeepSeek, or your own keys and local models",
+    "version": "3.24.81",
+    "publisher": "DanielSanMedium",
+    "state": true
+  },
+  {
+    "id": "dbaeumer.vscode-eslint",
+    "name": "ESLint",
+    "description": "Integrates ESLint JavaScript into VS Code.",
+    "version": "3.0.34",
+    "publisher": "dbaeumer",
+    "state": true
+  },
+  {
+    "id": "ecmel.vscode-html-css",
+    "name": "HTML CSS Support",
+    "description": "CSS Intellisense for HTML",
+    "version": "2.0.14",
+    "publisher": "ecmel",
+    "state": true
+  },
+  {
+    "id": "foxundermoon.next-js",
+    "name": "next.js",
+    "description": "next.js enhance",
+    "version": "0.0.2",
+    "publisher": "foxundermoon",
+    "state": false
+  },
+  {
+    "id": "george-alisson.html-preview-vscode",
+    "name": "HTML Preview",
+    "description": "Provides ability to preview HTML documents.",
+    "version": "0.2.5",
+    "publisher": "george-alisson",
+    "state": false
+  },
+  {
+    "id": "GitHub.vscode-pull-request-github",
+    "name": "GitHub Pull Requests",
+    "description": "Pull Request and Issue Provider for GitHub",
+    "version": "0.177.2026110904",
+    "publisher": "GitHub",
+    "state": true
+  },
+  {
+    "id": "glombardo.synclocal",
+    "name": "SyncLocal",
+    "description": "Sync your project with another folder un you local computer, like sync you repository folder with your Wamp folder ",
+    "version": "0.0.3",
+    "publisher": "glombardo",
+    "state": false
+  },
+  {
+    "id": "google.google-antigravity",
+    "name": "Google Antigravity",
+    "description": "Bring Google's agent-first development platform to Visual Studio Code.",
+    "version": "1.11.0",
+    "publisher": "google",
+    "state": true
+  },
+  {
+    "id": "GustavoASC.google-drive-vscode",
+    "name": "Google Drive™ for VSCode (unofficial extension)",
+    "description": "Unofficial extension to manage Google Drive™ files and folders directly from VSCode",
+    "version": "1.3.9",
+    "publisher": "GustavoASC",
+    "state": true
+  },
+  {
+    "id": "hbenl.vscode-test-explorer",
+    "name": "Test Explorer UI",
+    "description": "Run your tests in the Sidebar of Visual Studio Code",
+    "version": "2.22.1",
+    "publisher": "hbenl",
+    "state": true
+  },
+  {
+    "id": "hsnazar.hyper-term-theme",
+    "name": "Hyper Term Theme",
+    "description": "HyperTerm inspired VSCode theme with vivid syntaxcolors and a pitch black UI.",
+    "version": "0.3.0",
+    "publisher": "hsnazar",
+    "state": false
+  },
+  {
+    "id": "IvanArjona.cloudflaretunnel",
+    "name": "Cloudflare Tunnel",
+    "description": "A VSCode extension to create a local tunnel through Cloudflare",
+    "version": "1.0.3",
+    "publisher": "IvanArjona",
+    "state": true
+  },
+  {
+    "id": "jatatech.explorer-for-wrangler",
+    "name": "Explorer for Wrangler",
+    "description": "Run Wrangler and explore Cloudflare Worker resources from the VS Code Activity Bar.",
+    "version": "1.1.1",
+    "publisher": "jatatech",
+    "state": false
+  },
+  {
+    "id": "joy-yu.css-snippets",
+    "name": "CSS Snippets",
+    "description": "Shorthand snippets for css.",
+    "version": "1.0.4",
+    "publisher": "joy-yu",
+    "state": false
+  },
+  {
+    "id": "Lakkannawalikar.css-converter",
+    "name": "CSS Converter",
+    "description": "Convert HTML CSS to JS CSS for styled components and vice-versa.",
+    "version": "0.2.4",
+    "publisher": "Lakkannawalikar",
+    "state": false
+  },
+  {
+    "id": "larxx.github-blue",
+    "name": "Github Blue",
+    "description": "GitHub Blue theme - As seen from GitHub's home page.",
+    "version": "1.0.7",
+    "publisher": "larxx",
+    "state": false
+  },
+  {
+    "id": "lautpuspa.vscode-window-renamer",
+    "name": "Window Renamer",
+    "description": "Rename the current VS Code window from the Activity Bar.",
+    "version": "0.1.8",
+    "publisher": "lautpuspa",
+    "state": false
+  },
+  {
+    "id": "lvdn.s3x-explorer",
+    "name": "S3/R2 Explorer",
+    "description": "Browse and manage S3-compatible storage (Cloudflare R2, AWS S3, MinIO) directly in VS Code",
+    "version": "1.0.9",
+    "publisher": "lvdn",
+    "state": false
+  },
+  {
+    "id": "miguelcaetanodias.cloudflare-images-upload",
+    "name": "Cloudflare Images Upload",
+    "description": "Upload images to Cloudflare Images with drag & drop or paste - works in Markdown, HTML, CSS, JS, and more",
+    "version": "0.7.0",
+    "publisher": "miguelcaetanodias",
+    "state": true
+  },
+  {
+    "id": "mindaro-dev.file-downloader",
+    "name": "File Downloader",
+    "description": "Exposes an API that allows other extensions to download files.",
+    "version": "1.0.13",
+    "publisher": "mindaro-dev",
+    "state": true
+  },
+  {
+    "id": "Nijikajia.bocchi-the-rock-theme",
+    "name": "Bocchi The Rock Theme",
+    "description": "VS Code theme inspired by Bocchi The Rock!",
+    "version": "1.0.2",
+    "publisher": "Nijikajia",
+    "state": false
+  },
+  {
+    "id": "OakesSoftware.headers",
+    "name": "_headers for Netlify and Cloudflare Pages",
+    "description": "Syntax highlighting support for the _headers file in Netlify/Cloudflare",
+    "version": "0.1.1",
+    "publisher": "OakesSoftware",
+    "state": false
+  },
+  {
+    "id": "PulkitGangwar.nextjs-snippets",
+    "name": "Nextjs snippets",
+    "description": "snippets for nextjs",
+    "version": "1.0.3",
+    "publisher": "PulkitGangwar",
+    "state": false
+  },
+  {
+    "id": "sst-dev.opencode",
+    "name": "opencode",
+    "description": "opencode for VS Code",
+    "version": "1.0.0",
+    "publisher": "sst-dev",
+    "state": false
+  },
+  {
+    "id": "stanislav.vscode-nginx-unit",
+    "name": "NGINX Unit",
+    "description": "Support for NGINX Unit",
+    "version": "0.2.0",
+    "publisher": "stanislav",
+    "state": false
+  },
+  {
+    "id": "swalkerdev.cloudflare-kv-explorer",
+    "name": "Cloudflare KV Explorer",
+    "description": "Browse and inspect Cloudflare Workers KV stores during local development with Wrangler",
+    "version": "1.0.9",
+    "publisher": "swalkerdev",
+    "state": true
+  },
+  {
+    "id": "thedevlabs-io.shush",
+    "name": "Shush",
+    "description": "Opens .env, .dev.vars, and JSON config files with their values redacted, so secrets never flash on screen during calls or screen shares.",
+    "version": "0.4.0",
+    "publisher": "thedevlabs-io",
+    "state": true
+  },
+  {
+    "id": "TheImmersiveSaga.vscode-live-ui-editor",
+    "name": "Live UI Editor",
+    "description": "Visual editing for HTML and running apps: click to code, inspect styles, drag and resize, responsive previews, and AI page redesign with live preview, source diff review, and protected apply.",
+    "version": "0.4.0",
+    "publisher": "TheImmersiveSaga",
+    "state": false
+  },
+  {
+    "id": "thekalinga.bootstrap4-vscode",
+    "name": "Bootstrap 4, Font awesome 4, Font Awesome 5 Free & Pro snippets",
+    "description": "Bootstrap 4 snippets based on documentation + Font awesome 4 + Font Awesome 5 Free & Pro snippets",
+    "version": "6.1.0",
+    "publisher": "thekalinga",
+    "state": false
+  },
+  {
+    "id": "Willbot.tunnelfy",
+    "name": "Tunnelfy",
+    "description": "Manage Cloudflare tunnels from this VS Code extension. Streamline your development workflow by controlling your persistent and quick tunnels without leaving the IDE.",
+    "version": "0.2.3",
+    "publisher": "Willbot",
+    "state": false
+  },
+  {
+    "id": "william-voyek.vscode-nginx",
+    "name": "NGINX Configuration",
+    "description": "Syntax highlighting for NGINX configuration files",
+    "version": "0.7.2",
+    "publisher": "william-voyek",
+    "state": false
+  },
+  {
+    "id": "Wscats.eno",
+    "name": "Sass/Less/Stylus/Pug/Jade/Typescript/Javascript Compile Hero Pro",
+    "description": "🚀Easy to compile ts, tsx, scss, less, stylus, jade, pug and es6+ on save without using a build task.",
+    "version": "2.3.53",
+    "publisher": "Wscats",
+    "state": false
+  },
+  {
+    "id": "xabikos.JavaScriptSnippets",
+    "name": "JavaScript (ES6) code snippets",
+    "description": "Code snippets for JavaScript in ES6 syntax",
+    "version": "1.8.0",
+    "publisher": "xabikos",
+    "state": false
+  }
+]

@@ -16,7 +16,6 @@ import { requiresAuthentication } from "../lib/auth-redirect";
 import { SiteHeader } from "../components/site/SiteHeader";
 import { AuthRequired } from "../components/site/AuthRequired";
 import { SiteSettingsProvider, useSiteSettings } from "../components/site/theme";
-import { SplashScreen } from "../components/site/SplashScreen";
 
 /**
  * The page for a URL that is not here.
@@ -177,23 +176,11 @@ function RootShell({ children }: { children: ReactNode }) {
     <html
       lang="bg"
       className="dark"
-      style={{ backgroundColor: "#161B16", colorScheme: "dark" }}
       suppressHydrationWarning
     >
       <head>
-        <style>{`html, body { background-color: #161B16 !important; margin: 0; }`}</style>
         <HeadContent />
         <style dangerouslySetInnerHTML={{ __html: criticalCss }} />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(){
-  var forced=new URLSearchParams(window.location.search).get("splash");
-  var suppressed=forced==="0"||forced==="false";
-  if(!suppressed&&forced!=="1"&&forced!=="true"){try{suppressed=!!window.sessionStorage.getItem("tk-splash-done");}catch(e){}}
-  if(suppressed)document.documentElement.setAttribute("data-splash-suppressed","");
-})();`,
-          }}
-        />
         {/*
           This link stays render-blocking on purpose.
 
@@ -270,7 +257,6 @@ function RootShell({ children }: { children: ReactNode }) {
       </head>
       <body
         className="bg-background text-foreground min-h-screen antialiased selection:bg-primary selection:text-primary-foreground"
-        style={{ backgroundColor: "#161B16", colorScheme: "dark" }}
       >
         {children}
         {fullBleed ? null : (
@@ -348,7 +334,6 @@ function RootComponent() {
 
   return (
     <SiteSettingsProvider>
-      <SplashScreen />
       {fullBleed ? null : <SiteHeader />}
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       {protectedRoute ? (
