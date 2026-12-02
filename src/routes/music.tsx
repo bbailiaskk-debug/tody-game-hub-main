@@ -58,6 +58,7 @@ const libraryTracks: Track[] = [
   "саламът бяга Mix.mp3",
   "Световно на победата Mix.mp3",
   "Тодор е тук.mp3",
+  "Живота и геймърът.mp3",
 ].map((name) => ({
   id: name,
   name: name.replace(/\.[^/.]+$/, ""),

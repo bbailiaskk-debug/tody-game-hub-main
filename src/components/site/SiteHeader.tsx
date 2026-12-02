@@ -482,29 +482,29 @@ export function SiteHeader() {
                    * one next to it names one too, so the pair reads as two different
                    * kinds of thing rather than as the same thing twice.
                    *
-                   * A new tab, because Drive answers with its own page before the file
-                   * and this menu is over a page somebody is reading. `noopener` keeps
-                   * that page from reaching back into this window, and there is no
-                   * `download` attribute: it is ignored cross-origin, so it would only
-                   * look like it works.
+                   * Both files are served from this site, so these are direct download
+                   * links rather than navigation into an external drive page. The
+                   * filename on each link gives the browser a stable name for the file.
                    */}
                   {[
                     {
                       key: "windows",
                       href: PROGRAM_DOWNLOAD,
                       label: lang === "bg" ? "изтегли за windows" : "download for windows",
+                      download: "Tody-Game-Hub-1.0.0-setup-x64.exe",
                     },
                     {
                       key: "android",
                       href: ANDROID_DOWNLOAD,
                       label: lang === "bg" ? "изтегли за android" : "download for android",
+                      download: "Tody-Game-Hub.apk",
                     },
-                  ].map(({ key, href, label }) => (
+                  ].map(({ key, href, label, download }) => (
                     <a
                       key={key}
+                      id={`download-${key}`}
                       href={href}
-                      target="_blank"
-                      rel="noreferrer"
+                      download={download}
                       onClick={() => setMenuOpen(false)}
                       className="group flex items-center justify-between gap-3 rounded-full border border-border/60 bg-surface px-4 py-3.5 transition-colors hover:border-primary/50 hover:bg-surface-2"
                     >
